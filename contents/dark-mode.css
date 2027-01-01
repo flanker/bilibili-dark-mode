@@ -180,19 +180,45 @@ html.dark-bili:not([lab-style*='dark']):not(.theme-dark):not([data-match-theme='
 .dark-bili:not([lab-style*='dark']):not(.theme-dark):not([data-match-theme='dark']) bili-comments {
   filter: invert(var(--primary-invert-amount)) hue-rotate(0.5turn);
   --text1: #fff;
+  --text2: #a2a7ae;
   --graph_bg_thick: #333;
   --graph_bg_thin: #010101;
+  --graph_bg_regular: #232527;
+  --graph_bg_regular_float: #3a3d42;
+  --graph_weak: #46494d;
+  --Ga1: #2f3238;
+  --line_light: #232527;
+  --line_regular: #333;
   --bg1: #18191c;
+  --bg1_rgb: 24, 25, 28; /* 子评论加载遮罩背景色 */
+  --bg1_float: #2f3238;
+  --bg2: #1e2022;
+  --bg2_float: #242628;
   --bg3: #2f3238; /* 评论区背景色 */
   --brand_blue_thin: #333; /* 从收到的赞进入视频后自己消息的高亮 */
 }
 .dark-bili:not([lab-style*='dark']):not(.theme-dark):not([data-match-theme='dark']) bili-user-profile {
   filter: invert(var(--primary-invert-amount)) hue-rotate(0.5turn);
   --text1: #fff;
+  --text2: #a2a7ae;
+  --bg1_float: #2f3238;
+  --graph_bg_thick: #333;
+  --graph_bg_regular: #3a3d42;
+}
+.dark-bili:not([lab-style*='dark']):not(.theme-dark):not([data-match-theme='dark']) bili-emoji-popover {
+  filter: invert(var(--primary-invert-amount)) hue-rotate(0.5turn);
+  --text2: #a2a7ae;
   --bg1_float: #2f3238;
 }
 .dark-bili:not([lab-style*='dark']):not(.theme-dark):not([data-match-theme='dark']) bili-photoswipe {
   filter: invert(var(--primary-invert-amount)) hue-rotate(0.5turn);
+}
+.dark-bili:not([lab-style*='dark']):not(.theme-dark):not([data-match-theme='dark']) bili-comment-picture-goods-overlay {
+  filter: invert(var(--primary-invert-amount)) hue-rotate(0.5turn);
+  --text2: #a2a7ae;
+  --bg1: #18191c;
+  --bg1_float: #2f3238;
+  --line_regular: #333;
 }
 
 /* 评论区图片预览：图片预览组件，需要先做颜色反转，同时保留图片颜色不变 */
